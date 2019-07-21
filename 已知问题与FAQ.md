@@ -111,6 +111,7 @@
     KancollePlayerSimulatorEvolCore.dll被杀毒软件干掉了。该文件会在每次运行时自动释放，发布的压缩包内无此文件。
 
 * 启动时弹窗：“配置系统未能初始化” / 运行时弹窗报错：“配置系统未能初始化（……”
+
     读取窗口位置和大小设置时出错，怀疑是保存时保存的数据不完整，具体导致问题的原因不明，个别用户那里偶发。解决方法是删除```{系统盘}:\Users\{你的用户名}\AppData\Local\KancollePlayerSimulatorKa```这个文件夹。
 
 * 错误提示：没有查找到游戏API“/kcsapi/api_start2/getData”的数据
