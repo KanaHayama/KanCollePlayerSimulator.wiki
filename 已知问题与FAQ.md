@@ -24,11 +24,7 @@
 
 * 装备换错
 
-	换装备功能依赖ExtraData.json里的外部数据。如果数据有误或者舰船、装备较新在数据里没有则可能换错。如果你遇到了请在[Github Issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues "Github Issue")里报告给我舰船名、装备槽、装备名，请不要报告和其他人重复的错误。
-
-* 当正在执行出击时关联远征执行单元不能正常排队进入独占模式导致远征一直发不出去
-
-	下个版本解决。
+	换装备功能依赖ExtraData.json里的外部数据。如果数据有误或者舰船、装备较新在数据里没有则可能换错。如果你遇到了请用关于页面的运行Python脚本功能运行"配套资料"里的排查用python脚本。然后在[Github Issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues "Github Issue")里报告给我错误信息，请不要报告和其他人重复的错误。
 
 * 程序界面卡死
 
