@@ -24,7 +24,7 @@
 
 * 装备换错
 
-	换装备功能依赖ExtraData.json里的外部数据。如果数据有误或者舰船、装备较新在数据里没有则可能换错。如果你遇到了请用关于页面的运行Python脚本功能运行"配套资料"里的排查用python脚本。然后在[Github Issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues "Github Issue")里报告给我错误信息，请不要报告和其他人重复的错误。
+	现已知因未计入基地航空队中的舰载机，导致飞机换错。换装备功能依赖ExtraData.json里的外部数据。如果数据有误或者舰船、装备较新在数据里没有则可能换错。如果你遇到了请用关于页面的运行Python脚本功能运行"配套资料"里的排查用python脚本。然后在[Github Issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues "Github Issue")里报告给我错误信息，请不要报告和其他人重复的错误。
 
 * 程序界面卡死
 
