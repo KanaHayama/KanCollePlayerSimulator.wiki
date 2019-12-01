@@ -26,6 +26,14 @@
 
 	换装备功能依赖ExtraData.json里的外部数据。如果数据有误或者舰船、装备较新在数据里没有则可能换错。如果你遇到了请用关于页面的运行Python脚本功能运行"配套资料"里的排查用python脚本。然后在[Github Issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues "Github Issue")里报告给我错误信息，请不要报告和其他人重复的错误。
 
+* 报错"注册失败：注册码绑定错误"
+
+	换电脑登录时会遇到这个报错。原因未知。等至多3小时候可在新电脑上登录。
+
+* 换装备功能报错“Object reference not set to an instance of an object.”
+
+	原因未知。有报告称重新载入/设置更换装备执行单元后问题消失。
+
 * 启用插件WinAPI模式后，出击偶尔会卡住（比如卡在罗盘娘那），超时重试也失效
 
     原因不明，调试发现所有流程执行正常，本体发出点击指令后，游戏本身却并没被点击。我怀疑是真正的鼠标指针造成了干扰，需要收集更多情报，来判断是什么影响了执行。
