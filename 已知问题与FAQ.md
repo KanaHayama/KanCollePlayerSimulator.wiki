@@ -30,9 +30,9 @@
 
 	换电脑登录时会遇到这个报错。原因未知。等至多3小时候可在新电脑上登录。
 
-* 换装备功能报错“Object reference not set to an instance of an object.”
+* 报错“Object reference not set to an instance of an object.”
 
-	原因未知。有报告称重新载入/设置更换装备执行单元后问题消失。
+	怀疑是发布版本的加壳程序出错（也就是中彩票了）。有报告称重新载入/设置更换装备执行单元后问题消失。
 
 * 启动程序报错“Could not load type 'System.Windows.Forms.MenuItem' from assembly ...”
 
