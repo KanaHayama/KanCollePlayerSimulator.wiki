@@ -32,7 +32,7 @@
 
 * 报错“Object reference not set to an instance of an object.”
 
-	怀疑是发布版本的加壳程序出错（也就是中彩票了）。有报告称重新载入/设置更换装备执行单元后问题消失。
+	没有基地航空队的数据，手动点进“选择海域”画面后再使用KCPS即可。因为只有第一次进过这个画面，服务器才会返回基地航空队的数据。全新安装KCPS时因为缓存中没有数据的话就会出现这个问题。
 
 * 启动程序报错“Could not load type 'System.Windows.Forms.MenuItem' from assembly ...”
 
