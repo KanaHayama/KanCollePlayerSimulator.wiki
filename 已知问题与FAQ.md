@@ -1,5 +1,7 @@
 新用户请先阅读《[使用说明](https://github.com/KanaHayama/KanCollePlayerSimulator/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)》，不要先看这个。
 
+请善用搜索功能（按Ctrl+F），但可能会因为用词不同而搜索不到。
+
 ***
 
 # 已知问题（仅最新版本）
@@ -49,8 +51,6 @@
 # 简述
 
 此处的问题是不属于软件Bug的问题。
-
-善用搜索功能（按Ctrl+F），但可能会因为用词不同而搜索不到。
 
 ## 正文
 
