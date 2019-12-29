@@ -26,7 +26,7 @@
 
 * 装备换错
 
-	换装备功能依赖ExtraData.json里的外部数据。如果数据有误或者舰船、装备较新在数据里没有则可能换错。如果你遇到了请用关于页面的运行Python脚本功能运行"配套资料"里的排查用python脚本。然后在[Github Issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues "Github Issue")里报告给我错误信息，请不要报告和其他人重复的错误。
+	换装备功能依赖ExtraData.json里的外部数据。如果数据有误或者舰船、装备较新在数据里没有则可能换错。极端情况下如果基地航空队编成数据没有刷新也有可能换错，可以尝试进入“海域选择”页面后再试。如果你遇到了请用关于页面的运行Python脚本功能运行"配套资料"里的排查用python脚本。然后在[Github Issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues "Github Issue")里报告给我错误信息，请不要报告和其他人重复的错误。
 
 * 启用插件WinAPI模式后，出击偶尔会卡住（比如卡在罗盘娘那），超时重试也失效
 
