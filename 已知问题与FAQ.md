@@ -16,6 +16,10 @@
 
 ## 正文
 
+* 2月6日更新后无法入渠，报错“KancollePlayerSimulatorKaiCore.UnknownShipSortMethodException”
+
+	游戏UI改了，临时的解决方法是去下载KCPS的地方下载`Docking_ShipSelector_Sorting_Damage.png`，关掉KCPS，替换`data/images`文件夹下的同名文件，把游戏中入渠的排序方式切换成按照破损程度排序，启动KCPS。因为还有其他改动想要加到新版本里去，所以稍后再发布新版本。
+
 * 没开启6图（中部海域）没有开启基地航空队时，使用更换装备功能会报错：没有查找到游戏内“landBasedAirCorps”的状态数据
 
 	目前开启至少一个基地航空队后恢复正常。下个版本修复。
