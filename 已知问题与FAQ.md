@@ -16,18 +16,6 @@
 
 ## 正文
 
-* 2月7日更新后无法入渠，报错“KancollePlayerSimulatorKaiCore.UnknownShipSortMethodException”
-
-	游戏UI改了，临时的解决方法是去下载KCPS的地方下载`Docking_ShipSelector_Sorting_Damage.png`，关掉KCPS，替换`data/images`文件夹下的同名文件，把游戏中入渠的排序方式切换成按照破损程度排序，启动KCPS。因为还有其他改动想要加到新版本里去，所以稍后再发布新版本。
-
-* 没开启6图（中部海域）没有开启基地航空队时，使用更换装备功能会报错：没有查找到游戏内“landBasedAirCorps”的状态数据
-
-	目前开启至少一个基地航空队后恢复正常。下个版本修复。
-
-* 单舰队出击警戒阵可用轮形阵不可用的情况下设置轮形阵，默认改为选择单纵阵失败
-
-	下个版本修复，目前可以选别的阵型解决。做1.3.2.1时因为之前有人报告过，所以查了一遍但没发现问题，还以为是误报。结果发布后自己再用就回回都能遇到了。
-
 * 装备换错 或者 报错“××的××装备槽为空，不可以为××装备槽更换装备，更换装备失败”
 
 	换装备功能依赖ExtraData.json里的外部数据。如果数据有误或者舰船、装备较新在数据里没有则可能换错。极端情况下如果基地航空队编成数据没有刷新也有可能换错，可以尝试进入“海域选择”页面后再试。我偶尔会在本体下载页面发布更新的ExtraData.json文件，请下载后放到/data文件夹下替换同名文件，之后我会想办法把这个功能做成可以自动更新。如果新的ExtraData.json还不能解决问题，请用关于页面的运行Python脚本功能运行"配套资料"里的排查用python脚本。然后在[Github Issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues "Github Issue")里报告给我错误信息，如果其他人报告了相同的错误，请不要新建Issue，而是在原有issue下方评论“+1”。
