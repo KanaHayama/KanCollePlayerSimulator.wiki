@@ -20,6 +20,10 @@
 
 	1.3.3.0版本升级了OpenCvSharp，但这个版本的OpenCvSharp看来是[有问题的](https://github.com/shimat/opencvsharp/issues/818)，用不支持AVX指令的CPU的用户会遇到这个错误。遇到了可以先用Github上的1.3.2.1版本（该版本需替换附带的模板图片解决入渠报错的问题）。我下个版本会把OpenCvSharp退回到旧版本。
 
+* 出击到资源点（如1-6）不会自动点击返回
+
+	可能是改了UI吧，替换一下模板应该就可以。之后处理。
+
 * 装备换错 或者 报错“××的××装备槽为空，不可以为××装备槽更换装备，更换装备失败”
 
 	换装备功能依赖ExtraData.json里的外部数据。如果数据有误或者舰船、装备较新在数据里没有则可能换错。极端情况下如果基地航空队编成数据没有刷新也有可能换错，可以尝试进入“海域选择”页面后再试。我偶尔会在本体下载页面发布更新的ExtraData.json文件，请下载后放到/data文件夹下替换同名文件，之后我会想办法把这个功能做成可以自动更新。如果新的ExtraData.json还不能解决问题，请用关于页面的运行Python脚本功能运行"配套资料"里的排查用python脚本。然后在[Github Issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues "Github Issue")里报告给我错误信息，如果其他人报告了相同的错误，请不要新建Issue，而是在原有issue下方评论“+1”。
