@@ -18,7 +18,7 @@
 
 * 报错“The type initializer for 'OpenCvSharp.NativeMethods' threw an exception”
 
-	1.3.3.0版本升级了OpenCvSharp，但这个版本的OpenCvSharp看来是[有问题的](https://github.com/shimat/opencvsharp/issues/818)，用老旧（不支持AVX指令的）CPU的用户会遇到这个错误。遇到了可以先用Github上的1.3.2.1版本（该版本需替换附带的模板图片解决入渠报错的问题）。我下个版本会把OpenCvSharp退回到旧版本。
+	1.3.3.0版本升级了OpenCvSharp，但这个版本的OpenCvSharp看来是[有问题的](https://github.com/shimat/opencvsharp/issues/818)，用不支持AVX指令的CPU的用户会遇到这个错误。遇到了可以先用Github上的1.3.2.1版本（该版本需替换附带的模板图片解决入渠报错的问题）。我下个版本会把OpenCvSharp退回到旧版本。
 
 * 装备换错 或者 报错“××的××装备槽为空，不可以为××装备槽更换装备，更换装备失败”
 
