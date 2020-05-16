@@ -4,7 +4,7 @@
 
 获取最新消息及下载地址，请浏览站内其他文章。
 
-标签：脚本、辅助、按键精灵、自动远征、自动出击、艦これ、艦隊Collection、舰C、Kantai Collection、舰队collection、舰娘、BOT
+标签：脚本、辅助、按键精灵、自动远征、自动出击、艦これ、艦隊Collection、舰C、Kantai Collection、舰队collection、舰娘、BOT、マクロ
 
 ***
 
