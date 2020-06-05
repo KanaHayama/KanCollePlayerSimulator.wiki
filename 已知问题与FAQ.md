@@ -26,7 +26,7 @@
 
 * 报错“多次尝试点击母港上的按钮后页面未跳转”
 
-	正在收集该问题的相关信息。具体详见相关[issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues/38)。在里面补充你遇到的情况，可以帮助我定位问题。
+	具体详见相关[issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues/38)。在里面补充你遇到的情况，可以帮助我定位问题。目前我已经完成了一个能避开这个问题的修改，但我想攒其他修改，等开活动后一起发布，所以请再等几天吧……
 
 * 建造功能下方信息显示“修复渠”字样，应为“建造渠”
 
