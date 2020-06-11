@@ -22,7 +22,7 @@
 
 * 使用74EO浏览器以及对应插件的用户，更新到1.4.1版后无法正常使用入渠功能，报错“Cannot cast Newtonsoft.Json.Linq.JObject to Newtonsoft.Json.Linq.JToken”
 
-	这个版本用到了一个以前没用过的高速修复的数据项，我以为74EO这里返回的数据和poi一样，就没觉得会出啥问题。暂时退回1.4.0.3或者暂时换poi吧，然后时常留意一下74EO插件的更新。但因为我需要研究研究怎么正确启动74EO以及怎么成功编译那个插件，所以大概要费点时间。[相关issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues/43)，订阅这个issue能够在我解决问题关闭issue后收到邮件通知。
+	这个版本用到了一个以前没用过的高速修复的数据项，我以为74EO这里返回的数据和poi一样，就没觉得会出啥问题。暂时退回1.4.0.3或者暂时换poi吧，然后时常留意一下74EO插件的更新。但因为我需要研究研究怎么正确启动74EO以及怎么成功编译那个插件，所以大概要费点时间。[相关issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues/43)，订阅这个issue能够在我解决问题关闭issue后收到邮件通知。注意范例配置不适配1.4.0版，所以选择退回1.4.0.3的话使用最新的范例配置可能会有错误。
 
 * 不能启动程序，报错：“∞”不是属性“Top”的有效值
 
