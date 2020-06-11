@@ -20,6 +20,10 @@
 
 	这个版本poi分辨率的问题！想办法确保分辨率长宽比在5:3，打开“设置固定分辨率”后，可以切67%、100%、133%试一试。另外“游戏分辨率”上面还有个“缩放”条，是用于调整poi UI缩放的，调完分辨率还是不行的话，把这个再拖到100%试试。具体问题可以在[这个issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues/41)讨论。
 
+* 使用74EO浏览器以及对应插件的用户，更新到1.4.1版后无法正常使用入渠功能，报错“Cannot cast Newtonsoft.Json.Linq.JObject to Newtonsoft.Json.Linq.JToken”
+
+	这个版本用到了一个以前没用过的高速修复的数据项，我以为74EO这里返回的数据和poi一样，就没觉得会出啥问题。暂时退回1.4.0.3或者暂时换poi吧，然后时常留意一下74EO插件的更新。但因为我需要研究研究怎么正确启动74EO以及怎么成功编译那个插件，所以大概要费点时间。[相关issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues/43)，订阅这个issue能够在我解决问题关闭issue后收到邮件通知。
+
 * 不能启动程序，报错：“∞”不是属性“Top”的有效值
 
 	罕见，这问题我自己从没遇到过，所以不知道是出在哪里。看样子大概是哪个Json文件的哪里该填double值的叫Top的属性变成了无穷。如果有谁遇到了，帮忙找一下到底是在配置文件还是数据工具的数据文件出现就好了。解决方法目前我只听到有人零星的报告，重新解压一份程序到别的文件夹肯定可以解决问题，删掉默认配置文件（default.json）可能可以解决问题，不知道用笔记本替换默认配置文件里的∞到0能不能解决问题。如果你遇到了，欢迎到[这个issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues/42)下回复，帮助我解决这个问题。
