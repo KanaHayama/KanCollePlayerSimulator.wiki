@@ -149,7 +149,7 @@
 
 	使用poi的“扩展程序”-“高级设置”-“自动修复”后再试。
 
-* 报错“没有查找到游戏API‘/kcsapi/api_get_member/mapinfo’的数据”
+* 报错“没有查找到游戏API‘/kcsapi/api_get_member/mapinfo’的数据” / “Get data /kcsapi/api_get_member/mapinfo failed (status code NotFound)”
 
 	手动点进出击选海域的页面后再用脚本即可解决。
 
