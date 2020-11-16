@@ -209,7 +209,7 @@
 
 * 装备换错 / 能装的装备换不上 / 反复换上错误的装备
 
-	换装备功能依赖ExtraData.json里的外部数据。如果数据有误或者舰船、装备较新在数据里没有则可能换错。该数据会自动从[《是谁呼叫舰队》数据库](https://github.com/TeamFleet/WhoCallsTheFleet-DB)更新。极端情况下如果基地航空队编成数据没有刷新也有可能换错，可以尝试进入“海域选择”页面后再试。如果仍然有问题，请用关于页面的运行Python脚本功能运行"配套资料"里的排查用python脚本。然后在[Github Issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues)里报告给我错误信息，如果其他人报告了相同的错误，请不要新建Issue，而是在原有issue下方评论“+1”。
+	换装备功能依赖`extra/type.json`里的外部数据。如果数据有误或者舰船、装备较新在数据里没有则可能换错。该数据会自动从[《是谁呼叫舰队》数据库](https://github.com/TeamFleet/WhoCallsTheFleet-DB)更新。极端情况下如果基地航空队编成数据没有刷新也有可能换错，可以尝试进入“海域选择”页面后再试。如果仍然有问题，请用关于页面的运行Python脚本功能运行"配套资料"里的排查用python脚本。然后在[Github Issue](https://github.com/KanaHayama/KanCollePlayerSimulator/issues)里报告给我错误信息，如果其他人报告了相同的错误，请不要新建Issue，而是在原有issue下方评论“+1”。
 
 * 报错"[×××]的××装备槽中没能选定任何装备，请检查设置"
 
