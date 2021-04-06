@@ -18,7 +18,7 @@
 
 * poi 10.7版开始，无法执行鼠标操作。
 
-	poi 10.7修改了自己的一个默认设置，然而poi依赖的组件在新设置下有bug，会无法处理输入事件。解决方法是让poi使用原来的值，具体来说就是启动`poi.exe`时加入命令行选项`--disable-site-isolation-trials`。对于使用快捷方式启动poi的用户，可以右键单击，选择“属性”来打开快捷方式的“属性”窗口，然后修改“目标(T):”，在原有内容的末尾添加上述参数（如将`“C:\Program Files\poi\poi.exe”`改为`"C:\Program Files\poi\poi.exe" --disable-site-isolation-trials`，注意--之间有空格）。保存后使用此快捷方式打开poi即可恢复正常。
+	poi 10.7修改了自己的一个默认设置，然而poi依赖的组件在新设置下有bug，会无法处理输入事件。解决方法是让poi使用原来的值，具体来说就是启动`poi.exe`时加入命令行选项`--disable-site-isolation-trials`。对于使用快捷方式启动poi的用户，可以右键单击，选择“属性”来打开快捷方式的“属性”窗口，然后修改“目标(T):”，在原有内容的末尾添加上述参数（如将`“C:\Program Files\poi\poi.exe”`改为`"C:\Program Files\poi\poi.exe" --disable-site-isolation-trials`，注意--之前有空格）。保存后使用此快捷方式打开poi即可恢复正常。
 
 * 部分用户更新poi 10.6/10.7 版本后无法正常执行功能。比如放远征时选完了远征卡住不动，不会继续点击右下角的“决定”按钮；发完远征后报错“无法定位当前页面”；接任务时报错“无法找到从XXX到页面XXX的任何潜在路径”。
 
