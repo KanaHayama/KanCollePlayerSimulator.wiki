@@ -22,7 +22,7 @@
 
 * 游戏维护后更换装备报错“The navigation 'Ship.Class' cannot be loaded because one or more of the key or foreign key properties are shadow properties and the entity is not being tracked. Relationships using shadow values can only be loaded for tracked entities.”
 
-	去下载KCPS的地方下载一个用于替换原版本数据库文件的文件。游戏更新后如果有用户报告了类似问题，我会尽快给出更新的文件。以前这里是不会报错的，但自从游戏官方的API改了之后就有这个问题了，具体原因尚未查明（也没找到空闲时间去查），因为在我的Debug版本里不会遇到问题（这就是为什么我能够生成更新过的文件的原因）。
+	去下载KCPS的地方下载一个用于替换原版本数据库文件的文件。游戏更新后如果有用户报告了类似问题，我会尽快给出更新的文件。以前这里是不会报错的，但自从游戏官方的API改了之后就有这个问题了，具体原因尚未查明（也没找到空闲时间去查），不知道原因是因为在我的Debug版本里不会遇到这个报错（这就是为什么我能够生成更新过的文件）。
 
 * 期间限定海域开启时，编成功能会卡在选船。
 
