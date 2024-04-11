@@ -20,6 +20,10 @@
 
 	此问题与插件“未卜先知”无关，与poi本体有关。poi已对此问题发布更新，请使用11.0-beta.6版本的poi，否则会出现大破进击。此外请再次确认已启用KCPS设置中的`选阵型前在此检查有无伴随舰大破`功能。
 
+* 游戏维护后更换装备报错“The navigation 'Ship.Class' cannot be loaded because one or more of the key or foreign key properties are shadow properties and the entity is not being tracked. Relationships using shadow values can only be loaded for tracked entities.”
+
+	去下载KCPS的地方下载一个用于替换原版本数据库文件的文件。游戏更新后如果有用户报告了类似问题，我会尽快给出更新的文件。以前这里是不会报错的，但自从游戏官方的API改了之后就有这个问题了，具体原因尚未查明（也没找到空闲时间去查），因为在我的Debug版本里不会遇到问题（这就是为什么我能够生成更新过的文件的原因）。
+
 * 期间限定海域开启时，编成功能会卡在选船。
 
 	这是尝试切换右上角的贴条过滤器，但由于没有任何船出击活动海域，该过滤器不可用导致的。解决方法是去给船贴条。下个版本会解决该问题。
